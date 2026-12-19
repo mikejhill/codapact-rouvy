@@ -5,7 +5,7 @@
     "pyproject.toml": "1b349abcd37726ea1fcbe75cc506dd89c2158d31c52acc11862ef7b09b833d64",
     "src/codapact_rouvy/__init__.py": "4c976c4174e3aae740a00f91ba57dd0e7b1739bf9c8c6ab5bff845e6f3678c31",
     "src/codapact_rouvy/__main__.py": "c66f72e21443a96f151e35aebc1c0711090aaf3eff12540bb4e3f67c2f06bc1c",
-    "src/codapact_rouvy/_account.py": "e4cf5c3d5e0ef8166018fef031b7b468c652f99ae9fcb567d0f526da5d16e54d",
+    "src/codapact_rouvy/_account.py": "f553bb7f66fe2e0f042af2ff2f3a60af2d04dd20f943dc5424df7c8529980d1f",
     "src/codapact_rouvy/_model.json": "fd04e9f548bba7b27adb86ace3ef10fa689df20142e67fec91372229b002317a",
     "src/codapact_rouvy/_site.py": "b8014d674e12fbce44a3289563c42d4a8238bbd9f29a4d1c3c61c988888e5a28",
     "src/codapact_rouvy/_turbo_stream.py": "4c5e75d11d0e8705b34b34fb5aa2065f6841536672adce019b8cfe6bb597a277",
@@ -17,7 +17,7 @@
     "tests/e2e.json": "ed2417048c5bc356f883b017815f8326eb083d703be695ed5648efdcff665ba2",
     "tests/test_e2e.py": "240834bd8f6f1b7b4fccf756cbcbd4e2993d2be857838572c19e8796e1178cab"
   },
-  "generated_at": "2026-12-19T21:30:02Z",
+  "generated_at": "2026-12-19T21:34:35Z",
   "generator": "codapact/0.23.0",
   "source": {
     "location": "contracts/rouvy.yaml",
