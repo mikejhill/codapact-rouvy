@@ -1,0 +1,14 @@
+{
+  "config_sha256": "39ee73e8e93bfbf884db69ab8e522e7e755c404d036046266f370d61e5fae1b5",
+  "files": {
+    "README.md": "a9a601b2998a9ad3f22838029a2c3cbc10b023af27c7153d1b25366f6e2d6a58"
+  },
+  "generated_at": "2026-12-19T21:26:00Z",
+  "generator": "codapact/0.23.0",
+  "source": {
+    "location": "contracts/rouvy.yaml",
+    "sha256": "a59051a9069d55cbbe21d0df33fc67d9d0eed98b17e547346c64ad27f0e6a508",
+    "type": "openapi"
+  },
+  "version": 1
+}

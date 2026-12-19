@@ -1,0 +1,3412 @@
+{
+  "dry_runs": [
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account get-account",
+      "run": [
+        "account",
+        "get-account"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account get-settings",
+      "run": [
+        "account",
+        "get-settings"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account update-profile",
+      "run": [
+        "account",
+        "update-profile",
+        "--username",
+        "sample",
+        "--country-iso-code",
+        "sample",
+        "--gender",
+        "MALE",
+        "--timezone",
+        "sample",
+        "--language",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account update-body-metrics",
+      "run": [
+        "account",
+        "update-body-metrics",
+        "--weight",
+        "1.5",
+        "--height",
+        "1.5",
+        "--units",
+        "METRIC"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account update-privacy",
+      "run": [
+        "account",
+        "update-privacy",
+        "--privacy",
+        "PUBLIC"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account upload-avatar",
+      "run": [
+        "account",
+        "upload-avatar",
+        "--avatar",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account get-zones",
+      "run": [
+        "account",
+        "get-zones"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account update-zones",
+      "run": [
+        "account",
+        "update-zones",
+        "--type",
+        "power",
+        "--zones",
+        "1.5"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account list-connected-apps",
+      "run": [
+        "account",
+        "list-connected-apps"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account connect-app",
+      "run": [
+        "account",
+        "connect-app",
+        "sample",
+        "--redirect-url",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account disconnect-app",
+      "run": [
+        "account",
+        "disconnect-app",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account set-app-sync",
+      "run": [
+        "account",
+        "set-app-sync",
+        "sample",
+        "--sync"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account set-app-description",
+      "run": [
+        "account",
+        "set-app-description",
+        "sample",
+        "--generate-description"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account revoke-external-app",
+      "run": [
+        "account",
+        "revoke-external-app",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account list-connected-devices",
+      "run": [
+        "account",
+        "list-connected-devices"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account remove-device",
+      "run": [
+        "account",
+        "remove-device",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account get-notification-settings",
+      "run": [
+        "account",
+        "get-notification-settings"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account mark-notifications-seen",
+      "run": [
+        "account",
+        "mark-notifications-seen",
+        "--notification-ids",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account mute-user",
+      "run": [
+        "account",
+        "mute-user",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account unmute-user",
+      "run": [
+        "account",
+        "unmute-user",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "account import-career-data",
+      "run": [
+        "account",
+        "import-career-data",
+        "--units",
+        "METRIC",
+        "--total-distance",
+        "1.5",
+        "--total-elevation",
+        "1.5",
+        "--screenshot",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities get-feed",
+      "run": [
+        "activities",
+        "get-feed"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities list-feed-activities",
+      "run": [
+        "activities",
+        "list-feed-activities"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities list-activities",
+      "run": [
+        "activities",
+        "list-activities"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities list-outdoor-activities",
+      "run": [
+        "activities",
+        "list-outdoor-activities"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities get-activity",
+      "run": [
+        "activities",
+        "get-activity",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities get-month-stats",
+      "run": [
+        "activities",
+        "get-month-stats",
+        "--year",
+        "1",
+        "--month",
+        "1"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities delete-activity",
+      "run": [
+        "activities",
+        "delete-activity",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities share-activity",
+      "run": [
+        "activities",
+        "share-activity",
+        "sample",
+        "--provider-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "activities download-images",
+      "run": [
+        "activities",
+        "download-images",
+        "sample",
+        "--filename",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "assistant ask-assistant",
+      "run": [
+        "assistant",
+        "ask-assistant",
+        "--message",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "assistant clear-assistant",
+      "run": [
+        "assistant",
+        "clear-assistant",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar get-calendar",
+      "run": [
+        "calendar",
+        "get-calendar"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar list-scheduled-entries",
+      "run": [
+        "calendar",
+        "list-scheduled-entries",
+        "--current-year",
+        "1",
+        "--current-month",
+        "1"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar create-entry",
+      "run": [
+        "calendar",
+        "create-entry",
+        "--entity-type",
+        "ROUTE",
+        "--entity-id",
+        "sample",
+        "--schedule-at",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar search-items",
+      "run": [
+        "calendar",
+        "search-items",
+        "--search-query",
+        "sample",
+        "--search-type",
+        "routes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar reschedule-entry",
+      "run": [
+        "calendar",
+        "reschedule-entry",
+        "sample",
+        "--new-schedule-at",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "calendar delete-entry",
+      "run": [
+        "calendar",
+        "delete-entry",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-challenges-home",
+      "run": [
+        "challenges",
+        "get-challenges-home"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges list-challenges",
+      "run": [
+        "challenges",
+        "list-challenges",
+        "available"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-challenge",
+      "run": [
+        "challenges",
+        "get-challenge",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-results",
+      "run": [
+        "challenges",
+        "get-results",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges join-challenge",
+      "run": [
+        "challenges",
+        "join-challenge",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges leave-challenge",
+      "run": [
+        "challenges",
+        "leave-challenge",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-long-term-challenge",
+      "run": [
+        "challenges",
+        "get-long-term-challenge",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges join-long-term-challenge",
+      "run": [
+        "challenges",
+        "join-long-term-challenge",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-community-challenge",
+      "run": [
+        "challenges",
+        "get-community-challenge"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges list-community-contributors",
+      "run": [
+        "challenges",
+        "list-community-contributors"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges join-community-challenge",
+      "run": [
+        "challenges",
+        "join-community-challenge"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges get-club-challenge",
+      "run": [
+        "challenges",
+        "get-club-challenge",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges list-club-challenge-members",
+      "run": [
+        "challenges",
+        "list-club-challenge-members",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges pick-club-challenge-route",
+      "run": [
+        "challenges",
+        "pick-club-challenge-route",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges release-club-challenge-route",
+      "run": [
+        "challenges",
+        "release-club-challenge-route",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges finish-club-challenge-picks",
+      "run": [
+        "challenges",
+        "finish-club-challenge-picks",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "challenges poke-club-member",
+      "run": [
+        "challenges",
+        "poke-club-member",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "community get-voting",
+      "run": [
+        "community",
+        "get-voting"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "community vote",
+      "run": [
+        "community",
+        "vote",
+        "sample",
+        "--option-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "community hide-poll",
+      "run": [
+        "community",
+        "hide-poll",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "community get-explore",
+      "run": [
+        "community",
+        "get-explore"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "community get-content-previews",
+      "run": [
+        "community",
+        "get-content-previews",
+        "--refs",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events get-events-home",
+      "run": [
+        "events",
+        "get-events-home"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events create-event",
+      "run": [
+        "events",
+        "create-event",
+        "--route-id",
+        "sample",
+        "--title",
+        "sample",
+        "--type",
+        "RACE",
+        "--accessibility",
+        "PUBLIC",
+        "--date-time-local",
+        "sample",
+        "--date-time-offset",
+        "1"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events search-events",
+      "run": [
+        "events",
+        "search-events"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events get-event",
+      "run": [
+        "events",
+        "get-event",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events get-leaderboard",
+      "run": [
+        "events",
+        "get-leaderboard",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events list-registrations",
+      "run": [
+        "events",
+        "list-registrations",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events get-event-rider-detail",
+      "run": [
+        "events",
+        "get-event-rider-detail",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events join-event",
+      "run": [
+        "events",
+        "join-event",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events leave-event",
+      "run": [
+        "events",
+        "leave-event",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events set-leader",
+      "run": [
+        "events",
+        "set-leader",
+        "sample",
+        "--firebase-uid",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events get-event-options",
+      "run": [
+        "events",
+        "get-event-options"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events update-event",
+      "run": [
+        "events",
+        "update-event",
+        "sample",
+        "--route-id",
+        "sample",
+        "--title",
+        "sample",
+        "--type",
+        "RACE",
+        "--accessibility",
+        "PUBLIC",
+        "--date-time-local",
+        "sample",
+        "--date-time-offset",
+        "1"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events delete-event",
+      "run": [
+        "events",
+        "delete-event",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events invite-rider",
+      "run": [
+        "events",
+        "invite-rider",
+        "sample",
+        "--uid",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events invite-all-friends",
+      "run": [
+        "events",
+        "invite-all-friends",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events share-with-club",
+      "run": [
+        "events",
+        "share-with-club",
+        "sample",
+        "--invite-members",
+        "--post-to-feed"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events accept-invitation",
+      "run": [
+        "events",
+        "accept-invitation",
+        "sample",
+        "--session-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events decline-invitation",
+      "run": [
+        "events",
+        "decline-invitation",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "events download-activities",
+      "run": [
+        "events",
+        "download-activities",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends get-friends",
+      "run": [
+        "friends",
+        "get-friends"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends list-friends",
+      "run": [
+        "friends",
+        "list-friends"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends search-users",
+      "run": [
+        "friends",
+        "search-users",
+        "--query",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends send-request",
+      "run": [
+        "friends",
+        "send-request",
+        "sample",
+        "--username",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends accept-request",
+      "run": [
+        "friends",
+        "accept-request",
+        "sample",
+        "--friend-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends decline-request",
+      "run": [
+        "friends",
+        "decline-request",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "friends remove-friend",
+      "run": [
+        "friends",
+        "remove-friend",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-social-home",
+      "run": [
+        "groups",
+        "get-social-home"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups search-clubs",
+      "run": [
+        "groups",
+        "search-clubs"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-club",
+      "run": [
+        "groups",
+        "get-club",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups update-club",
+      "run": [
+        "groups",
+        "update-club",
+        "sample",
+        "--name",
+        "sample",
+        "--tag",
+        "sample",
+        "--description",
+        "sample",
+        "--access",
+        "open"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups list-club-members",
+      "run": [
+        "groups",
+        "list-club-members",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups set-club-member-role",
+      "run": [
+        "groups",
+        "set-club-member-role",
+        "sample",
+        "sample",
+        "--role",
+        "ADMIN"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups remove-club-member",
+      "run": [
+        "groups",
+        "remove-club-member",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups block-club-member",
+      "run": [
+        "groups",
+        "block-club-member",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups unblock-club-member",
+      "run": [
+        "groups",
+        "unblock-club-member",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups accept-club-request",
+      "run": [
+        "groups",
+        "accept-club-request",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups decline-club-request",
+      "run": [
+        "groups",
+        "decline-club-request",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups search-communities",
+      "run": [
+        "groups",
+        "search-communities"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-community",
+      "run": [
+        "groups",
+        "get-community",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups update-community",
+      "run": [
+        "groups",
+        "update-community",
+        "sample",
+        "--name",
+        "sample",
+        "--description",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups list-community-members",
+      "run": [
+        "groups",
+        "list-community-members",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups set-community-member-role",
+      "run": [
+        "groups",
+        "set-community-member-role",
+        "sample",
+        "sample",
+        "--role",
+        "ADMIN"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups remove-community-member",
+      "run": [
+        "groups",
+        "remove-community-member",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups block-community-member",
+      "run": [
+        "groups",
+        "block-community-member",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups unblock-community-member",
+      "run": [
+        "groups",
+        "unblock-community-member",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups accept-community-request",
+      "run": [
+        "groups",
+        "accept-community-request",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups decline-community-request",
+      "run": [
+        "groups",
+        "decline-community-request",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-club-leaderboard",
+      "run": [
+        "groups",
+        "get-club-leaderboard",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups set-club-logo",
+      "run": [
+        "groups",
+        "set-club-logo",
+        "sample",
+        "--image",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups remove-club-logo",
+      "run": [
+        "groups",
+        "remove-club-logo",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups set-community-logo",
+      "run": [
+        "groups",
+        "set-community-logo",
+        "sample",
+        "--logo",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups remove-community-logo",
+      "run": [
+        "groups",
+        "remove-community-logo",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups set-community-cover",
+      "run": [
+        "groups",
+        "set-community-cover",
+        "sample",
+        "--cover-image",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups remove-community-cover",
+      "run": [
+        "groups",
+        "remove-community-cover",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-club-draft",
+      "run": [
+        "groups",
+        "get-club-draft"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups save-club-draft",
+      "run": [
+        "groups",
+        "save-club-draft",
+        "--name",
+        "sample",
+        "--tag",
+        "sample",
+        "--description",
+        "sample",
+        "--access",
+        "open"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups create-club",
+      "run": [
+        "groups",
+        "create-club",
+        "--force"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-community-draft",
+      "run": [
+        "groups",
+        "get-community-draft"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups save-community-draft",
+      "run": [
+        "groups",
+        "save-community-draft",
+        "--name",
+        "sample",
+        "--description",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups create-community",
+      "run": [
+        "groups",
+        "create-community"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups get-membership-conflict",
+      "run": [
+        "groups",
+        "get-membership-conflict"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups join-group",
+      "run": [
+        "groups",
+        "join-group",
+        "sample",
+        "--group-type",
+        "CLUB"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups request-membership",
+      "run": [
+        "groups",
+        "request-membership",
+        "sample",
+        "--group-type",
+        "CLUB"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups cancel-membership-request",
+      "run": [
+        "groups",
+        "cancel-membership-request",
+        "sample",
+        "--group-type",
+        "CLUB"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups accept-group-invitation",
+      "run": [
+        "groups",
+        "accept-group-invitation",
+        "sample",
+        "--group-type",
+        "CLUB",
+        "--request-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups decline-group-invitation",
+      "run": [
+        "groups",
+        "decline-group-invitation",
+        "sample",
+        "--group-type",
+        "CLUB",
+        "--request-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups leave-group",
+      "run": [
+        "groups",
+        "leave-group",
+        "sample",
+        "--group-type",
+        "CLUB"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups respond-to-join-request",
+      "run": [
+        "groups",
+        "respond-to-join-request",
+        "sample",
+        "sample",
+        "--intent",
+        "accept-join-request"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups invite-to-group",
+      "run": [
+        "groups",
+        "invite-to-group",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups share-group",
+      "run": [
+        "groups",
+        "share-group",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups transfer-ownership",
+      "run": [
+        "groups",
+        "transfer-ownership",
+        "sample",
+        "--new-owner-id",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups delete-group",
+      "run": [
+        "groups",
+        "delete-group",
+        "sample",
+        "--group-type",
+        "CLUB",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups report-group",
+      "run": [
+        "groups",
+        "report-group",
+        "sample",
+        "--reason",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "groups search-members",
+      "run": [
+        "groups",
+        "search-members",
+        "sample",
+        "--query",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts list-comments",
+      "run": [
+        "posts",
+        "list-comments",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts create-comment",
+      "run": [
+        "posts",
+        "create-comment",
+        "sample",
+        "sample",
+        "--content",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts create-post",
+      "run": [
+        "posts",
+        "create-post",
+        "sample",
+        "--content",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts delete-post",
+      "run": [
+        "posts",
+        "delete-post",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts delete-comment",
+      "run": [
+        "posts",
+        "delete-comment",
+        "sample",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts pin-post",
+      "run": [
+        "posts",
+        "pin-post",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts unpin-post",
+      "run": [
+        "posts",
+        "unpin-post",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts report-post",
+      "run": [
+        "posts",
+        "report-post",
+        "sample",
+        "--reason",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "posts report-comment",
+      "run": [
+        "posts",
+        "report-comment",
+        "sample",
+        "--reason",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-overview",
+      "run": [
+        "profile",
+        "get-overview"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-career",
+      "run": [
+        "profile",
+        "get-career"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-achievements",
+      "run": [
+        "profile",
+        "get-achievements"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-trophies",
+      "run": [
+        "profile",
+        "get-trophies"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-social",
+      "run": [
+        "profile",
+        "get-social"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-rider-overview",
+      "run": [
+        "profile",
+        "get-rider-overview",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-rider-social",
+      "run": [
+        "profile",
+        "get-rider-social",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile list-trophies",
+      "run": [
+        "profile",
+        "list-trophies"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "profile get-year-in-review",
+      "run": [
+        "profile",
+        "get-year-in-review"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "rewards get-offer",
+      "run": [
+        "rewards",
+        "get-offer",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "rewards redeem-offer",
+      "run": [
+        "rewards",
+        "redeem-offer",
+        "sample",
+        "--price",
+        "1.5"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-routes-home",
+      "run": [
+        "routes",
+        "get-routes-home"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes search-routes",
+      "run": [
+        "routes",
+        "search-routes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-collection",
+      "run": [
+        "routes",
+        "get-collection",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-route",
+      "run": [
+        "routes",
+        "get-route",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-route-summary",
+      "run": [
+        "routes",
+        "get-route-summary",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-route-rider-detail",
+      "run": [
+        "routes",
+        "get-route-rider-detail",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-leaderboard",
+      "run": [
+        "routes",
+        "get-leaderboard",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes list-passes",
+      "run": [
+        "routes",
+        "list-passes",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes list-segments",
+      "run": [
+        "routes",
+        "list-segments",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-segment-leaderboard",
+      "run": [
+        "routes",
+        "get-segment-leaderboard",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes list-segment-passes",
+      "run": [
+        "routes",
+        "list-segment-passes",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-map",
+      "run": [
+        "routes",
+        "get-map"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-geometries",
+      "run": [
+        "routes",
+        "get-geometries",
+        "--ids",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes get-route-favorite-state",
+      "run": [
+        "routes",
+        "get-route-favorite-state",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes add-to-collection",
+      "run": [
+        "routes",
+        "add-to-collection",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes remove-from-collection",
+      "run": [
+        "routes",
+        "remove-from-collection",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes import-route",
+      "run": [
+        "routes",
+        "import-route",
+        "--route-file",
+        "c2FtcGxl",
+        "--route-name",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "routes update-map-settings",
+      "run": [
+        "routes",
+        "update-map-settings",
+        "--user-countries",
+        "--include-user-completion"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "training-plans list-training-plans",
+      "run": [
+        "training-plans",
+        "list-training-plans"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "training-plans get-training-plan",
+      "run": [
+        "training-plans",
+        "get-training-plan",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "training-plans get-registration",
+      "run": [
+        "training-plans",
+        "get-registration",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "training-plans join-training-plan",
+      "run": [
+        "training-plans",
+        "join-training-plan",
+        "sample",
+        "--start-at",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "training-plans leave-training-plan",
+      "run": [
+        "training-plans",
+        "leave-training-plan",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-workouts-home",
+      "run": [
+        "workouts",
+        "get-workouts-home"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts create-workout",
+      "run": [
+        "workouts",
+        "create-workout",
+        "--name",
+        "sample",
+        "--access",
+        "PUBLIC",
+        "--recommended-route-id",
+        "sample",
+        "--segments",
+        "[{\"duration\": 1, \"intervalType\": \"CONSTANT\", \"primaryType\": \"FTP\"}]"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts search-workouts",
+      "run": [
+        "workouts",
+        "search-workouts"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-collection",
+      "run": [
+        "workouts",
+        "get-collection",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-workout",
+      "run": [
+        "workouts",
+        "get-workout",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts update-workout",
+      "run": [
+        "workouts",
+        "update-workout",
+        "sample",
+        "--name",
+        "sample",
+        "--access",
+        "PUBLIC",
+        "--recommended-route-id",
+        "sample",
+        "--segments",
+        "[{\"duration\": 1, \"intervalType\": \"CONSTANT\", \"primaryType\": \"FTP\"}]"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts delete-workout",
+      "run": [
+        "workouts",
+        "delete-workout",
+        "sample",
+        "--yes"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-workout-rider-detail",
+      "run": [
+        "workouts",
+        "get-workout-rider-detail",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-workout-options",
+      "run": [
+        "workouts",
+        "get-workout-options"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts import-workout",
+      "run": [
+        "workouts",
+        "import-workout",
+        "--file",
+        "c2FtcGxl"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts get-workout-favorite-state",
+      "run": [
+        "workouts",
+        "get-workout-favorite-state",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts add-to-collection",
+      "run": [
+        "workouts",
+        "add-to-collection",
+        "sample",
+        "sample"
+      ]
+    },
+    {
+      "auth": [
+        "account"
+      ],
+      "name": "workouts remove-from-collection",
+      "run": [
+        "workouts",
+        "remove-from-collection",
+        "sample",
+        "sample",
+        "--yes"
+      ]
+    }
+  ],
+  "help": [
+    [
+      "account",
+      "get-account"
+    ],
+    [
+      "account",
+      "get-settings"
+    ],
+    [
+      "account",
+      "update-profile"
+    ],
+    [
+      "account",
+      "update-body-metrics"
+    ],
+    [
+      "account",
+      "update-privacy"
+    ],
+    [
+      "account",
+      "upload-avatar"
+    ],
+    [
+      "account",
+      "get-zones"
+    ],
+    [
+      "account",
+      "update-zones"
+    ],
+    [
+      "account",
+      "list-connected-apps"
+    ],
+    [
+      "account",
+      "connect-app"
+    ],
+    [
+      "account",
+      "disconnect-app"
+    ],
+    [
+      "account",
+      "set-app-sync"
+    ],
+    [
+      "account",
+      "set-app-description"
+    ],
+    [
+      "account",
+      "revoke-external-app"
+    ],
+    [
+      "account",
+      "list-connected-devices"
+    ],
+    [
+      "account",
+      "remove-device"
+    ],
+    [
+      "account",
+      "get-notification-settings"
+    ],
+    [
+      "account",
+      "mark-notifications-seen"
+    ],
+    [
+      "account",
+      "mute-user"
+    ],
+    [
+      "account",
+      "unmute-user"
+    ],
+    [
+      "account",
+      "import-career-data"
+    ],
+    [
+      "activities",
+      "get-feed"
+    ],
+    [
+      "activities",
+      "list-feed-activities"
+    ],
+    [
+      "activities",
+      "list-activities"
+    ],
+    [
+      "activities",
+      "list-outdoor-activities"
+    ],
+    [
+      "activities",
+      "get-activity"
+    ],
+    [
+      "activities",
+      "get-month-stats"
+    ],
+    [
+      "activities",
+      "delete-activity"
+    ],
+    [
+      "activities",
+      "share-activity"
+    ],
+    [
+      "activities",
+      "download-images"
+    ],
+    [
+      "assistant",
+      "ask-assistant"
+    ],
+    [
+      "assistant",
+      "clear-assistant"
+    ],
+    [
+      "calendar",
+      "get-calendar"
+    ],
+    [
+      "calendar",
+      "list-scheduled-entries"
+    ],
+    [
+      "calendar",
+      "create-entry"
+    ],
+    [
+      "calendar",
+      "search-items"
+    ],
+    [
+      "calendar",
+      "reschedule-entry"
+    ],
+    [
+      "calendar",
+      "delete-entry"
+    ],
+    [
+      "challenges",
+      "get-challenges-home"
+    ],
+    [
+      "challenges",
+      "list-challenges"
+    ],
+    [
+      "challenges",
+      "get-challenge"
+    ],
+    [
+      "challenges",
+      "get-results"
+    ],
+    [
+      "challenges",
+      "join-challenge"
+    ],
+    [
+      "challenges",
+      "leave-challenge"
+    ],
+    [
+      "challenges",
+      "get-long-term-challenge"
+    ],
+    [
+      "challenges",
+      "join-long-term-challenge"
+    ],
+    [
+      "challenges",
+      "get-community-challenge"
+    ],
+    [
+      "challenges",
+      "list-community-contributors"
+    ],
+    [
+      "challenges",
+      "join-community-challenge"
+    ],
+    [
+      "challenges",
+      "get-club-challenge"
+    ],
+    [
+      "challenges",
+      "list-club-challenge-members"
+    ],
+    [
+      "challenges",
+      "pick-club-challenge-route"
+    ],
+    [
+      "challenges",
+      "release-club-challenge-route"
+    ],
+    [
+      "challenges",
+      "finish-club-challenge-picks"
+    ],
+    [
+      "challenges",
+      "poke-club-member"
+    ],
+    [
+      "community",
+      "get-voting"
+    ],
+    [
+      "community",
+      "vote"
+    ],
+    [
+      "community",
+      "hide-poll"
+    ],
+    [
+      "community",
+      "get-explore"
+    ],
+    [
+      "community",
+      "get-content-previews"
+    ],
+    [
+      "events",
+      "get-events-home"
+    ],
+    [
+      "events",
+      "create-event"
+    ],
+    [
+      "events",
+      "search-events"
+    ],
+    [
+      "events",
+      "get-event"
+    ],
+    [
+      "events",
+      "get-leaderboard"
+    ],
+    [
+      "events",
+      "list-registrations"
+    ],
+    [
+      "events",
+      "get-event-rider-detail"
+    ],
+    [
+      "events",
+      "join-event"
+    ],
+    [
+      "events",
+      "leave-event"
+    ],
+    [
+      "events",
+      "set-leader"
+    ],
+    [
+      "events",
+      "get-event-options"
+    ],
+    [
+      "events",
+      "update-event"
+    ],
+    [
+      "events",
+      "delete-event"
+    ],
+    [
+      "events",
+      "invite-rider"
+    ],
+    [
+      "events",
+      "invite-all-friends"
+    ],
+    [
+      "events",
+      "share-with-club"
+    ],
+    [
+      "events",
+      "accept-invitation"
+    ],
+    [
+      "events",
+      "decline-invitation"
+    ],
+    [
+      "events",
+      "download-activities"
+    ],
+    [
+      "friends",
+      "get-friends"
+    ],
+    [
+      "friends",
+      "list-friends"
+    ],
+    [
+      "friends",
+      "search-users"
+    ],
+    [
+      "friends",
+      "send-request"
+    ],
+    [
+      "friends",
+      "accept-request"
+    ],
+    [
+      "friends",
+      "decline-request"
+    ],
+    [
+      "friends",
+      "remove-friend"
+    ],
+    [
+      "groups",
+      "get-social-home"
+    ],
+    [
+      "groups",
+      "search-clubs"
+    ],
+    [
+      "groups",
+      "get-club"
+    ],
+    [
+      "groups",
+      "update-club"
+    ],
+    [
+      "groups",
+      "list-club-members"
+    ],
+    [
+      "groups",
+      "set-club-member-role"
+    ],
+    [
+      "groups",
+      "remove-club-member"
+    ],
+    [
+      "groups",
+      "block-club-member"
+    ],
+    [
+      "groups",
+      "unblock-club-member"
+    ],
+    [
+      "groups",
+      "accept-club-request"
+    ],
+    [
+      "groups",
+      "decline-club-request"
+    ],
+    [
+      "groups",
+      "search-communities"
+    ],
+    [
+      "groups",
+      "get-community"
+    ],
+    [
+      "groups",
+      "update-community"
+    ],
+    [
+      "groups",
+      "list-community-members"
+    ],
+    [
+      "groups",
+      "set-community-member-role"
+    ],
+    [
+      "groups",
+      "remove-community-member"
+    ],
+    [
+      "groups",
+      "block-community-member"
+    ],
+    [
+      "groups",
+      "unblock-community-member"
+    ],
+    [
+      "groups",
+      "accept-community-request"
+    ],
+    [
+      "groups",
+      "decline-community-request"
+    ],
+    [
+      "groups",
+      "get-club-leaderboard"
+    ],
+    [
+      "groups",
+      "set-club-logo"
+    ],
+    [
+      "groups",
+      "remove-club-logo"
+    ],
+    [
+      "groups",
+      "set-community-logo"
+    ],
+    [
+      "groups",
+      "remove-community-logo"
+    ],
+    [
+      "groups",
+      "set-community-cover"
+    ],
+    [
+      "groups",
+      "remove-community-cover"
+    ],
+    [
+      "groups",
+      "get-club-draft"
+    ],
+    [
+      "groups",
+      "save-club-draft"
+    ],
+    [
+      "groups",
+      "create-club"
+    ],
+    [
+      "groups",
+      "get-community-draft"
+    ],
+    [
+      "groups",
+      "save-community-draft"
+    ],
+    [
+      "groups",
+      "create-community"
+    ],
+    [
+      "groups",
+      "get-membership-conflict"
+    ],
+    [
+      "groups",
+      "join-group"
+    ],
+    [
+      "groups",
+      "request-membership"
+    ],
+    [
+      "groups",
+      "cancel-membership-request"
+    ],
+    [
+      "groups",
+      "accept-group-invitation"
+    ],
+    [
+      "groups",
+      "decline-group-invitation"
+    ],
+    [
+      "groups",
+      "leave-group"
+    ],
+    [
+      "groups",
+      "respond-to-join-request"
+    ],
+    [
+      "groups",
+      "invite-to-group"
+    ],
+    [
+      "groups",
+      "share-group"
+    ],
+    [
+      "groups",
+      "transfer-ownership"
+    ],
+    [
+      "groups",
+      "delete-group"
+    ],
+    [
+      "groups",
+      "report-group"
+    ],
+    [
+      "groups",
+      "search-members"
+    ],
+    [
+      "posts",
+      "list-comments"
+    ],
+    [
+      "posts",
+      "create-comment"
+    ],
+    [
+      "posts",
+      "create-post"
+    ],
+    [
+      "posts",
+      "delete-post"
+    ],
+    [
+      "posts",
+      "delete-comment"
+    ],
+    [
+      "posts",
+      "pin-post"
+    ],
+    [
+      "posts",
+      "unpin-post"
+    ],
+    [
+      "posts",
+      "report-post"
+    ],
+    [
+      "posts",
+      "report-comment"
+    ],
+    [
+      "profile",
+      "get-overview"
+    ],
+    [
+      "profile",
+      "get-career"
+    ],
+    [
+      "profile",
+      "get-achievements"
+    ],
+    [
+      "profile",
+      "get-trophies"
+    ],
+    [
+      "profile",
+      "get-social"
+    ],
+    [
+      "profile",
+      "get-rider-overview"
+    ],
+    [
+      "profile",
+      "get-rider-social"
+    ],
+    [
+      "profile",
+      "list-trophies"
+    ],
+    [
+      "profile",
+      "get-year-in-review"
+    ],
+    [
+      "rewards",
+      "get-offer"
+    ],
+    [
+      "rewards",
+      "redeem-offer"
+    ],
+    [
+      "routes",
+      "get-routes-home"
+    ],
+    [
+      "routes",
+      "search-routes"
+    ],
+    [
+      "routes",
+      "get-collection"
+    ],
+    [
+      "routes",
+      "get-route"
+    ],
+    [
+      "routes",
+      "get-route-summary"
+    ],
+    [
+      "routes",
+      "get-route-rider-detail"
+    ],
+    [
+      "routes",
+      "get-leaderboard"
+    ],
+    [
+      "routes",
+      "list-passes"
+    ],
+    [
+      "routes",
+      "list-segments"
+    ],
+    [
+      "routes",
+      "get-segment-leaderboard"
+    ],
+    [
+      "routes",
+      "list-segment-passes"
+    ],
+    [
+      "routes",
+      "get-map"
+    ],
+    [
+      "routes",
+      "get-geometries"
+    ],
+    [
+      "routes",
+      "get-route-favorite-state"
+    ],
+    [
+      "routes",
+      "add-to-collection"
+    ],
+    [
+      "routes",
+      "remove-from-collection"
+    ],
+    [
+      "routes",
+      "import-route"
+    ],
+    [
+      "routes",
+      "update-map-settings"
+    ],
+    [
+      "training-plans",
+      "list-training-plans"
+    ],
+    [
+      "training-plans",
+      "get-training-plan"
+    ],
+    [
+      "training-plans",
+      "get-registration"
+    ],
+    [
+      "training-plans",
+      "join-training-plan"
+    ],
+    [
+      "training-plans",
+      "leave-training-plan"
+    ],
+    [
+      "workouts",
+      "get-workouts-home"
+    ],
+    [
+      "workouts",
+      "create-workout"
+    ],
+    [
+      "workouts",
+      "search-workouts"
+    ],
+    [
+      "workouts",
+      "get-collection"
+    ],
+    [
+      "workouts",
+      "get-workout"
+    ],
+    [
+      "workouts",
+      "update-workout"
+    ],
+    [
+      "workouts",
+      "delete-workout"
+    ],
+    [
+      "workouts",
+      "get-workout-rider-detail"
+    ],
+    [
+      "workouts",
+      "get-workout-options"
+    ],
+    [
+      "workouts",
+      "import-workout"
+    ],
+    [
+      "workouts",
+      "get-workout-favorite-state"
+    ],
+    [
+      "workouts",
+      "add-to-collection"
+    ],
+    [
+      "workouts",
+      "remove-from-collection"
+    ]
+  ],
+  "package": "codapact_rouvy",
+  "prefix": "ROUVY",
+  "program": "codapact-rouvy",
+  "response_validation": "strict",
+  "scenarios": [
+    {
+      "auth": "required",
+      "expect": {
+        "not_empty": [
+          "user_profile.user_name"
+        ]
+      },
+      "name": "signed-in settings",
+      "run": [
+        "account",
+        "get-settings"
+      ]
+    },
+    {
+      "auth": "required",
+      "expect": {
+        "exit": 0
+      },
+      "name": "own activities",
+      "run": [
+        "activities",
+        "list-activities"
+      ]
+    },
+    {
+      "auth": "none",
+      "env": {
+        "ROUVY_ACCOUNT_EMAIL": "",
+        "ROUVY_ACCOUNT_PASSWORD": ""
+      },
+      "expect": {
+        "exit": 3
+      },
+      "name": "anonymous call is an auth error",
+      "run": [
+        "account",
+        "get-settings"
+      ]
+    }
+  ],
+  "schemes": [
+    {
+      "fields": [
+        "email",
+        "password"
+      ],
+      "kind": "api_key",
+      "location": "cookie",
+      "name": "account",
+      "wire": "session"
+    }
+  ],
+  "smoke": [
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account get-account",
+      "run": [
+        "account",
+        "get-account"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account get-settings",
+      "run": [
+        "account",
+        "get-settings"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account get-zones",
+      "run": [
+        "account",
+        "get-zones"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account list-connected-apps",
+      "run": [
+        "account",
+        "list-connected-apps"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account list-connected-devices",
+      "run": [
+        "account",
+        "list-connected-devices"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "account get-notification-settings",
+      "run": [
+        "account",
+        "get-notification-settings"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "activities get-feed",
+      "run": [
+        "activities",
+        "get-feed"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "activities list-feed-activities",
+      "run": [
+        "activities",
+        "list-feed-activities"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "activities list-activities",
+      "run": [
+        "activities",
+        "list-activities"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "activities list-outdoor-activities",
+      "run": [
+        "activities",
+        "list-outdoor-activities"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "calendar get-calendar",
+      "run": [
+        "calendar",
+        "get-calendar"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "challenges get-challenges-home",
+      "run": [
+        "challenges",
+        "get-challenges-home"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "challenges get-community-challenge",
+      "run": [
+        "challenges",
+        "get-community-challenge"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "challenges list-community-contributors",
+      "run": [
+        "challenges",
+        "list-community-contributors"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "community get-voting",
+      "run": [
+        "community",
+        "get-voting"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "community get-explore",
+      "run": [
+        "community",
+        "get-explore"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "events get-events-home",
+      "run": [
+        "events",
+        "get-events-home"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "events search-events",
+      "run": [
+        "events",
+        "search-events"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "events get-event-options",
+      "run": [
+        "events",
+        "get-event-options"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "friends get-friends",
+      "run": [
+        "friends",
+        "get-friends"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "friends list-friends",
+      "run": [
+        "friends",
+        "list-friends"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "groups get-social-home",
+      "run": [
+        "groups",
+        "get-social-home"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "groups search-clubs",
+      "run": [
+        "groups",
+        "search-clubs"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "groups search-communities",
+      "run": [
+        "groups",
+        "search-communities"
+      ]
+    },
+    {
+      "auth": [
+        [
+          "account"
+        ]
+      ],
+      "name": "groups get-club-draft",
+      "run": [
+        "groups",
+        "get-club-draft"
+      ]
+    }
+  ],
+  "suite_version": 2
+}

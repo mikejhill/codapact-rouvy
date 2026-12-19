@@ -1,0 +1,116 @@
+version: 1
+source:
+  type: openapi
+  path: contracts/rouvy.yaml   # hand-maintained: ROUVY does not publish these requests
+shape:
+  - group: {by: tag}
+surface:
+  conventional_names: false   # several reads per group: get-career and get-trophies, not get
+cli:
+  env_prefix: ROUVY
+  auth_plugin: codapact_rouvy._account:provider
+  auth:
+    account:
+      check: account_getSettings
+      docs: >-
+        The email and password of your ROUVY account. ROUVY's firewall must let this program
+        sign in; see the README's section on the firewall.
+      fields:
+        email: {help: account email}
+        password: {secret: true, help: account password}
+  skill:   # agent skill shipped in the package: codapact-rouvy skill install --dir DIR
+    api_name: ROUVY
+    description: >-
+      Read and change a ROUVY indoor cycling account (weight, FTP, zones, activities, career,
+      routes, workouts, calendar, events, challenges, friends, clubs) through the
+      `codapact-rouvy` CLI. Use when the user asks about their ROUVY rides, training, or
+      account, or wants something planned, joined, or updated there.
+readme:
+  name: ROUVY
+  docs: https://riders.rouvy.com/
+  repository: mikejhill/codapact-rouvy
+  examples:
+    - account get-settings --query user_profile.weight
+    - account update-body-metrics --weight 70.5 --height 180 --units METRIC
+    - activities list-activities --query 'activities[].title'
+    - routes search-routes --country it --order-by DISTANCE --order-dir ASC
+    - workouts import-workout --file @intervals.zwo
+  sections:
+    - title: "About This API"
+      body: |
+        ROUVY does not publish this API. The coda sends the same data requests as ROUVY's
+        rider website, [riders.rouvy.com](https://riders.rouvy.com/), mapped on 2026-12-19.
+        It can break whenever ROUVY changes the site. Use it for your own account.
+
+        | Part | Basis |
+        | --- | --- |
+        | Reads | Observed on the live site, except `activities download-images`, `events download-activities`, `groups search-members`, and `rewards get-offer` |
+        | Changes | Taken from the site's own code. What they answer has not been observed, so check the result with a read. `x-observed: false` marks them in the contract |
+
+        `rewards redeem-offer`, `groups create-club`, and `groups create-community` spend the
+        account's coins. `--dry-run` shows any request without sending it.
+
+        This project is not affiliated with ROUVY.
+    - title: "ROUVY's Firewall"
+      body: |
+        Since November 2026, a Cloudflare bot check in front of the site refuses programs,
+        sign-in included. The command then fails with `ROUVY's firewall refused the request`.
+        Only ROUVY can allow a program through, and this project does not try to get around
+        the check. It names itself in the `User-Agent` header and leaves a place for whatever
+        ROUVY asks for:
+
+        - **Fixed headers**: set `ROUVY_REQUEST_HEADERS` to a JSON object, such as
+          `{"X-Partner-Key": "..."}`. Every request carries them, sign-in included. They are
+          never sent to another host.
+        - **Signed requests**: in Python, pass a `signer`. It receives each finished request
+          and returns it with the signature added.
+    - title: "Signing In"
+      body: |
+        `uvx codapact-rouvy auth login` asks for your ROUVY email and password and saves them
+        in the system's credential store. Scripts can set `ROUVY_ACCOUNT_EMAIL` and
+        `ROUVY_ACCOUNT_PASSWORD` instead. The session is cached, and renewed when ROUVY ends
+        it. Accounts that only sign in with Google, Apple, or Facebook need a ROUVY password.
+    - title: "Signing In from Python"
+      body: |
+        ```python
+        from codapact.core.net import SafeHttpClient
+        from codapact.runtime import StaticAuth
+        from codapact_rouvy import Client
+        from codapact_rouvy._account import AccountLogin, HeaderSigner
+
+        http = SafeHttpClient()
+        login = AccountLogin(email, password, http, signer=HeaderSigner({"X-Partner-Key": key}))
+        rouvy = Client(
+            transport=http, auth=StaticAuth({"account": login}), response_validation="warn"
+        )
+        rouvy.account.update_body_metrics(weight=70.5, height=180, units="METRIC")
+        ```
+
+        `response_validation="warn"` keeps answers usable when ROUVY changes a field.
+
+        | Error | Meaning |
+        | --- | --- |
+        | `_account.InvalidCredentialsError` | ROUVY refused the email and password |
+        | `_account.SignInUnavailableError` | ROUVY did not judge them; try again later |
+        | `_site.BlockedError` | The firewall refused the request |
+        | `_site.RateLimitedError` | Too many requests |
+        | `ApiError` | The site rejected the request, with its reason |
+e2e:
+  # Live tier (ROUVY_E2E_LIVE=1): read-only, safe on any account.
+  scenarios:
+    - {name: signed-in settings, run: [account, get-settings], auth: required, expect: {not_empty: [user_profile.user_name]}}
+    - {name: own activities, run: [activities, list-activities], auth: required, expect: {exit: 0}}
+    - {name: anonymous call is an auth error, run: [account, get-settings], auth: none, env: {ROUVY_ACCOUNT_EMAIL: "", ROUVY_ACCOUNT_PASSWORD: ""}, expect: {exit: 3}}
+targets:
+  - name: python
+    output: gen/python
+    options:
+      package: codapact_rouvy
+      distribution: codapact-rouvy
+      protocols: {rouvy-site: "codapact_rouvy._site:Site"}
+      include:
+        _turbo_stream.py: handlers/turbo_stream.py
+        _site.py: handlers/site.py
+        _account.py: handlers/account.py
+  - {name: python-cli, output: gen/python}
+  - {name: python-readme, output: .}
