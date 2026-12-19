@@ -231,3 +231,11 @@ def test_a_program_can_name_itself() -> None:
     account = AccountLogin(EMAIL, PASSWORD, http, signer=name)
     Client(transport=http, auth=StaticAuth({"account": account})).profile.get_career()
     assert {r.headers["User-Agent"] for r in http.sent} == {"my-app/1"}
+
+
+def test_the_overview_includes_the_profile_header() -> None:
+    header = {"careerData": {"historyData": {"currentPoints": 10}}, "friendsCount": 2}
+    rouvy, _ = client(page(**{"profile.($id)": header, "profile.($id).overview": {"activities": []}}))
+    overview = rouvy.profile.get_overview()
+    assert overview["career_data"]["history_data"]["current_points"] == 10
+    assert (overview["friends_count"], overview["activities"]) == (2, [])

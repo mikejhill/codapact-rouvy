@@ -1,13 +1,13 @@
 {
-  "config_sha256": "39ee73e8e93bfbf884db69ab8e522e7e755c404d036046266f370d61e5fae1b5",
+  "config_sha256": "b88969ba04f7e1591951b788ea15b91d8498953b3db1ed3246ccdedd1938b51d",
   "files": {
-    "README.md": "a9a601b2998a9ad3f22838029a2c3cbc10b023af27c7153d1b25366f6e2d6a58"
+    "README.md": "3ae5bcd5508be2b5c6b602a59857cb485042b84940d700f3cfa25a28d23ead04"
   },
-  "generated_at": "2026-12-19T21:26:00Z",
+  "generated_at": "2026-12-19T21:30:02Z",
   "generator": "codapact/0.23.0",
   "source": {
     "location": "contracts/rouvy.yaml",
-    "sha256": "a59051a9069d55cbbe21d0df33fc67d9d0eed98b17e547346c64ad27f0e6a508",
+    "sha256": "458d67259052a3f1c40d236a6c5c95f5895fa24beb9e4a5405bcd112e4eb39f2",
     "type": "openapi"
   },
   "version": 1

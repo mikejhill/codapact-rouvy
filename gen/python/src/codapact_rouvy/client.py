@@ -677,7 +677,7 @@ class _ProfileResource:
         self._runtime = runtime
 
     def get_overview(self) -> _t.ProfileGetOverviewResponse:
-        """Get your period totals and recent activities."""
+        """Get your profile, career level, friend count, period totals, and recent activities."""
         return cast('_t.ProfileGetOverviewResponse', self._runtime.call('profile_get_overview', call_args({})))
 
     def get_career(self) -> _t.ProfileGetCareerResponse:
@@ -697,7 +697,7 @@ class _ProfileResource:
         return cast('_t.ProfileGetSocialResponse', self._runtime.call('profile_get_social', call_args({})))
 
     def get_rider_overview(self, *, id: str) -> _t.ProfileGetRiderOverviewResponse:
-        """Get another rider's period totals and recent activities, as far as their privacy settings allow."""
+        """Get another rider's profile, career level, period totals, and recent activities, as far as their privacy settings allow."""
         return cast('_t.ProfileGetRiderOverviewResponse', self._runtime.call('profile_get_rider_overview', call_args({'id': id})))
 
     def get_rider_social(self, *, id: str) -> _t.ProfileGetRiderSocialResponse:

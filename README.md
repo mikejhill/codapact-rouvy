@@ -13,7 +13,7 @@ Generated from this exact contract; regenerating it with the same Codapact versi
 | API | [ROUVY](https://riders.rouvy.com/) |
 | Contract | OpenAPI [`contracts/rouvy.yaml`](https://github.com/mikejhill/codapact-rouvy/blob/HEAD/contracts/rouvy.yaml) |
 | Version | `2026-12-19` |
-| SHA-256 | `a59051a9069d55cbbe21d0df33fc67d9d0eed98b17e547346c64ad27f0e6a508` |
+| SHA-256 | `458d67259052a3f1c40d236a6c5c95f5895fa24beb9e4a5405bcd112e4eb39f2` |
 | Generator | [Codapact](https://github.com/mikejhill/codapact) `0.23.0` |
 
 The SHA-256 of a UTF-8 contract reads CRLF line endings as LF, so every checkout matches:
@@ -128,8 +128,8 @@ rouvy.account.update_body_metrics(weight=70.5, height=180, units="METRIC")
 
 | Error | Meaning |
 | --- | --- |
-| `_account.InvalidCredentialsError` | ROUVY refused the email and password |
-| `_account.SignInUnavailableError` | ROUVY did not judge them; try again later |
+| `_account.InvalidCredentialsError` | ROUVY refused the email and password, or disabled the account (`AccountDisabledError`) |
+| `_account.SignInUnavailableError` | ROUVY did not judge them, or pauses sign-ins (`TooManySignInsError`); try again later |
 | `_site.BlockedError` | The firewall refused the request |
 | `_site.RateLimitedError` | Too many requests |
 | `ApiError` | The site rejected the request, with its reason |
