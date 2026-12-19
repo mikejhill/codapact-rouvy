@@ -11,12 +11,14 @@ from codapact.runtime import HttpRequest, HttpResponse
 from codapact.runtime.errors import AuthError, ClientError
 from codapact.runtime.oauth import MemoryTokenStore
 from codapact_rouvy._account import (
+    AccountDisabledError,
     AccountLogin,
     HeaderSigner,
     InvalidCredentialsError,
     MemorySessions,
     SignInUnavailableError,
     StoredSessions,
+    TooManySignInsError,
     provider,
 )
 from codapact_rouvy._site import USER_AGENT, BlockedError
@@ -217,3 +219,10 @@ def test_the_cli_adds_the_headers_rouvy_assigned() -> None:
 def test_malformed_headers_are_explained(value: str) -> None:
     with pytest.raises(AuthError, match="ROUVY_REQUEST_HEADERS must be a JSON object"):
         provider(context(environ={"ROUVY_REQUEST_HEADERS": value}))
+
+
+def test_a_disabled_account_and_a_pause_have_their_own_errors() -> None:
+    with pytest.raises(AccountDisabledError):
+        login(FakeHttp(rejected_login("auth/user-disabled"))).login()
+    with pytest.raises(TooManySignInsError):
+        login(FakeHttp(rejected_login("auth/too-many-requests"))).login()

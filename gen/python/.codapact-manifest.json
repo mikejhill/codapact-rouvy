@@ -1,27 +1,27 @@
 {
-  "config_sha256": "39ee73e8e93bfbf884db69ab8e522e7e755c404d036046266f370d61e5fae1b5",
+  "config_sha256": "b88969ba04f7e1591951b788ea15b91d8498953b3db1ed3246ccdedd1938b51d",
   "files": {
-    "README.md": "f0b9fe34f6c5cd00cb3023e6b88797d1e9c39e91a46864dc1e94f9b46cde2122",
+    "README.md": "f8fbaaf242748b66d2d82108deee3d360644853a26d90a31e21d5304429d7453",
     "pyproject.toml": "1b349abcd37726ea1fcbe75cc506dd89c2158d31c52acc11862ef7b09b833d64",
     "src/codapact_rouvy/__init__.py": "4c976c4174e3aae740a00f91ba57dd0e7b1739bf9c8c6ab5bff845e6f3678c31",
     "src/codapact_rouvy/__main__.py": "c66f72e21443a96f151e35aebc1c0711090aaf3eff12540bb4e3f67c2f06bc1c",
-    "src/codapact_rouvy/_account.py": "59eba0095ce8a8afdbc28aaa16ca20438b2b02b85af2dfb3465c5a6ae3dc8e8a",
-    "src/codapact_rouvy/_model.json": "0c68e207445d48e3298570f3c0e62b5ef64cc016b68f01ddc7f598e6a5f6bd03",
+    "src/codapact_rouvy/_account.py": "e4cf5c3d5e0ef8166018fef031b7b468c652f99ae9fcb567d0f526da5d16e54d",
+    "src/codapact_rouvy/_model.json": "fd04e9f548bba7b27adb86ace3ef10fa689df20142e67fec91372229b002317a",
     "src/codapact_rouvy/_site.py": "b8014d674e12fbce44a3289563c42d4a8238bbd9f29a4d1c3c61c988888e5a28",
     "src/codapact_rouvy/_turbo_stream.py": "4c5e75d11d0e8705b34b34fb5aa2065f6841536672adce019b8cfe6bb597a277",
-    "src/codapact_rouvy/cli.py": "7b2c4d4dea664412d92e3843e499fdee748fbdbca6937d675c92fd4bfb082006",
-    "src/codapact_rouvy/client.py": "f81a4dd500ae6e40a5209dce116e937935dcbe9b4c4d45a42c49301d4f0e5006",
+    "src/codapact_rouvy/cli.py": "4e9eed2c669082eeeffe0d2b3ab0a1405376fabef9d85e77e2e68060ab26e74d",
+    "src/codapact_rouvy/client.py": "735df72eadf7e12c75fe64e5eeca135c443cdf5272b97c1489787caf4480ca54",
     "src/codapact_rouvy/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "src/codapact_rouvy/skill/SKILL.md": "a5842b5f85ab78639baaff722fa916b77edb5331a68e470aa3c3eed0b25a1003",
-    "src/codapact_rouvy/types.py": "be0ac1edf1a5a31b011afb0651c88fe109f76ec439b0e9c67637a50360cc2854",
+    "src/codapact_rouvy/types.py": "c2dcdf59265392bb32ecb3d7d54c8cf5f133d3293c5e377d0a7bc378e0db6d2a",
     "tests/e2e.json": "ed2417048c5bc356f883b017815f8326eb083d703be695ed5648efdcff665ba2",
     "tests/test_e2e.py": "240834bd8f6f1b7b4fccf756cbcbd4e2993d2be857838572c19e8796e1178cab"
   },
-  "generated_at": "2026-12-19T21:26:00Z",
+  "generated_at": "2026-12-19T21:30:02Z",
   "generator": "codapact/0.23.0",
   "source": {
     "location": "contracts/rouvy.yaml",
-    "sha256": "a59051a9069d55cbbe21d0df33fc67d9d0eed98b17e547346c64ad27f0e6a508",
+    "sha256": "458d67259052a3f1c40d236a6c5c95f5895fa24beb9e4a5405bcd112e4eb39f2",
     "type": "openapi"
   },
   "version": 1

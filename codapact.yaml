@@ -90,8 +90,8 @@ readme:
 
         | Error | Meaning |
         | --- | --- |
-        | `_account.InvalidCredentialsError` | ROUVY refused the email and password |
-        | `_account.SignInUnavailableError` | ROUVY did not judge them; try again later |
+        | `_account.InvalidCredentialsError` | ROUVY refused the email and password, or disabled the account (`AccountDisabledError`) |
+        | `_account.SignInUnavailableError` | ROUVY did not judge them, or pauses sign-ins (`TooManySignInsError`); try again later |
         | `_site.BlockedError` | The firewall refused the request |
         | `_site.RateLimitedError` | Too many requests |
         | `ApiError` | The site rejected the request, with its reason |

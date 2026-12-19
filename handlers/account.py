@@ -45,10 +45,18 @@ class InvalidCredentialsError(AuthError):
     """ROUVY refused the email and password."""
 
 
+class AccountDisabledError(InvalidCredentialsError):
+    """ROUVY knows the account but has disabled it."""
+
+
 class SignInUnavailableError(AuthError):
     """ROUVY did not judge the credentials: too many attempts, or its sign-in failed."""
 
     upstream = True
+
+
+class TooManySignInsError(SignInUnavailableError):
+    """ROUVY pauses sign-ins for a while."""
 
 
 class SessionStore(Protocol):
@@ -165,7 +173,7 @@ def _check(response: HttpResponse) -> None:
     """
     check_blocked(response)
     if response.status == 429:
-        raise SignInUnavailableError("ROUVY limits sign-ins (HTTP 429); try again later")
+        raise TooManySignInsError("ROUVY limits sign-ins (HTTP 429); try again later")
     if response.status >= 500:
         raise SignInUnavailableError(f"ROUVY's sign-in failed (HTTP {response.status})")
     if 300 <= response.status < 400:
@@ -181,9 +189,9 @@ def _check(response: HttpResponse) -> None:
     if any(code in reasons for code in _REJECTED):
         raise InvalidCredentialsError("ROUVY refused the email and password")
     if "auth/user-disabled" in reasons:
-        raise InvalidCredentialsError("this ROUVY account is disabled")
+        raise AccountDisabledError("this ROUVY account is disabled")
     if "auth/too-many-requests" in reasons:
-        raise SignInUnavailableError("ROUVY paused sign-ins after too many attempts; try later")
+        raise TooManySignInsError("ROUVY paused sign-ins after too many attempts; try later")
     raise SignInUnavailableError("ROUVY refused the sign-in without a known reason")
 
 

@@ -1306,6 +1306,7 @@
           "kind": "custom",
           "options": {
             "routes": [
+              "routes/_main.profile.($id)",
               "routes/_main.profile.($id).overview"
             ]
           },
@@ -1336,7 +1337,7 @@
         "kind": "ref",
         "name": "ProfileGetOverviewResponse"
       },
-      "summary": "Get your period totals and recent activities.",
+      "summary": "Get your profile, career level, friend count, period totals, and recent activities.",
       "tags": [
         "profile"
       ]
@@ -1546,6 +1547,7 @@
           "kind": "custom",
           "options": {
             "routes": [
+              "routes/_main.profile.($id)",
               "routes/_main.profile.($id).overview"
             ]
           },
@@ -1591,7 +1593,7 @@
         "kind": "ref",
         "name": "ProfileGetRiderOverviewResponse"
       },
-      "summary": "Get another rider's period totals and recent activities, as far as their privacy settings allow.",
+      "summary": "Get another rider's profile, career level, period totals, and recent activities, as far as their privacy settings allow.",
       "tags": [
         "profile"
       ]
@@ -14924,7 +14926,7 @@
           "required": false,
           "type": {
             "kind": "ref",
-            "name": "ActivitiesGetFeedResponseCareerData"
+            "name": "CareerData"
           },
           "wire_name": "careerData"
         },
@@ -15077,241 +15079,6 @@
       ],
       "kind": "record",
       "name": "ActivitiesGetFeedResponse"
-    },
-    {
-      "fields": [
-        {
-          "name": "history_data",
-          "required": false,
-          "type": {
-            "kind": "ref",
-            "name": "ActivitiesGetFeedResponseCareerDataHistoryData"
-          },
-          "wire_name": "historyData"
-        },
-        {
-          "name": "career_levels",
-          "required": false,
-          "type": {
-            "item": {
-              "kind": "ref",
-              "name": "CareerLevel"
-            },
-            "kind": "list"
-          },
-          "wire_name": "careerLevels"
-        }
-      ],
-      "kind": "record",
-      "name": "ActivitiesGetFeedResponseCareerData"
-    },
-    {
-      "fields": [
-        {
-          "name": "current_points",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "float"
-          },
-          "wire_name": "currentPoints"
-        },
-        {
-          "name": "experience",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "integer"
-          }
-        },
-        {
-          "name": "history",
-          "required": false,
-          "type": {
-            "kind": "ref",
-            "name": "ActivitiesGetFeedResponseCareerDataHistoryDataHistory"
-          }
-        }
-      ],
-      "kind": "record",
-      "name": "ActivitiesGetFeedResponseCareerDataHistoryData"
-    },
-    {
-      "fields": [
-        {
-          "name": "level_1",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-1"
-        },
-        {
-          "name": "level_10",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-10"
-        },
-        {
-          "name": "level_11",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-11"
-        },
-        {
-          "name": "level_12",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-12"
-        },
-        {
-          "name": "level_13",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-13"
-        },
-        {
-          "name": "level_14",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-14"
-        },
-        {
-          "name": "level_15",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-15"
-        },
-        {
-          "name": "level_16",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-16"
-        },
-        {
-          "name": "level_17",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-17"
-        },
-        {
-          "name": "level_18",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-18"
-        },
-        {
-          "name": "level_19",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-19"
-        },
-        {
-          "name": "level_2",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-2"
-        },
-        {
-          "name": "level_3",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-3"
-        },
-        {
-          "name": "level_4",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-4"
-        },
-        {
-          "name": "level_5",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-5"
-        },
-        {
-          "name": "level_6",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-6"
-        },
-        {
-          "name": "level_7",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-7"
-        },
-        {
-          "name": "level_8",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-8"
-        },
-        {
-          "name": "level_9",
-          "required": false,
-          "type": {
-            "kind": "primitive",
-            "scalar": "string"
-          },
-          "wire_name": "level-9"
-        }
-      ],
-      "kind": "record",
-      "name": "ActivitiesGetFeedResponseCareerDataHistoryDataHistory"
     },
     {
       "fields": [
@@ -16951,6 +16718,68 @@
           "value": "workouts"
         }
       ]
+    },
+    {
+      "fields": [
+        {
+          "name": "history_data",
+          "required": false,
+          "type": {
+            "kind": "ref",
+            "name": "CareerDataHistoryData"
+          },
+          "wire_name": "historyData"
+        },
+        {
+          "name": "career_levels",
+          "required": false,
+          "type": {
+            "item": {
+              "kind": "ref",
+              "name": "CareerLevel"
+            },
+            "kind": "list"
+          },
+          "wire_name": "careerLevels"
+        }
+      ],
+      "kind": "record",
+      "name": "CareerData"
+    },
+    {
+      "fields": [
+        {
+          "name": "current_points",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "float"
+          },
+          "wire_name": "currentPoints"
+        },
+        {
+          "name": "experience",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "integer"
+          }
+        },
+        {
+          "docs": "When each level was reached.",
+          "name": "history",
+          "required": false,
+          "type": {
+            "kind": "map",
+            "value": {
+              "kind": "primitive",
+              "scalar": "any"
+            }
+          }
+        }
+      ],
+      "kind": "record",
+      "name": "CareerDataHistoryData"
     },
     {
       "fields": [
@@ -25104,6 +24933,32 @@
             "kind": "primitive",
             "scalar": "string"
           }
+        },
+        {
+          "name": "career_data",
+          "required": false,
+          "type": {
+            "kind": "ref",
+            "name": "CareerData"
+          },
+          "wire_name": "careerData"
+        },
+        {
+          "name": "user",
+          "required": false,
+          "type": {
+            "kind": "ref",
+            "name": "ProfileUser"
+          }
+        },
+        {
+          "name": "friends_count",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "integer"
+          },
+          "wire_name": "friendsCount"
         }
       ],
       "kind": "record",
@@ -25230,6 +25085,59 @@
             "kind": "primitive",
             "scalar": "string"
           }
+        },
+        {
+          "name": "career_data",
+          "required": false,
+          "type": {
+            "kind": "ref",
+            "name": "CareerData"
+          },
+          "wire_name": "careerData"
+        },
+        {
+          "name": "user",
+          "required": false,
+          "type": {
+            "kind": "ref",
+            "name": "ProfileUser"
+          }
+        },
+        {
+          "name": "friends_count",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "integer"
+          },
+          "wire_name": "friendsCount"
+        },
+        {
+          "name": "is_friend",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "boolean"
+          },
+          "wire_name": "isFriend"
+        },
+        {
+          "name": "friend_request_pending",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "boolean"
+          },
+          "wire_name": "friendRequestPending"
+        },
+        {
+          "name": "is_muted",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "boolean"
+          },
+          "wire_name": "isMuted"
         }
       ],
       "kind": "record",
@@ -26040,6 +25948,102 @@
       ],
       "kind": "record",
       "name": "ProfileListTrophiesResponseTrophiesData"
+    },
+    {
+      "fields": [
+        {
+          "name": "firebase_uid",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "firebaseUid"
+        },
+        {
+          "name": "username",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          }
+        },
+        {
+          "name": "first_name",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "firstName"
+        },
+        {
+          "name": "last_name",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "lastName"
+        },
+        {
+          "name": "gender",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          }
+        },
+        {
+          "name": "country_code",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "countryCode"
+        },
+        {
+          "name": "career_badge_url",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "careerBadgeUrl"
+        },
+        {
+          "name": "age_group",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "string"
+          },
+          "wire_name": "ageGroup"
+        },
+        {
+          "name": "avatar",
+          "required": false,
+          "type": {
+            "inner": {
+              "kind": "primitive",
+              "scalar": "string"
+            },
+            "kind": "nullable"
+          }
+        },
+        {
+          "name": "is_private",
+          "required": false,
+          "type": {
+            "kind": "primitive",
+            "scalar": "boolean"
+          },
+          "wire_name": "isPrivate"
+        }
+      ],
+      "kind": "record",
+      "name": "ProfileUser"
     },
     {
       "fields": [

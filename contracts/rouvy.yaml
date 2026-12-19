@@ -799,7 +799,7 @@ paths:
       operationId: profile_getOverview
       tags:
       - profile
-      summary: Get your period totals and recent activities.
+      summary: Get your profile, career level, friend count, period totals, and recent activities.
       responses:
         '200':
           description: OK
@@ -843,9 +843,16 @@ paths:
                     type: string
                   username:
                     type: string
+                  careerData:
+                    $ref: '#/components/schemas/CareerData'
+                  user:
+                    $ref: '#/components/schemas/ProfileUser'
+                  friendsCount:
+                    type: integer
                 additionalProperties: true
       x-codapact-protocol:
         routes:
+        - routes/_main.profile.($id)
         - routes/_main.profile.($id).overview
   /profile/career:
     get:
@@ -1018,8 +1025,8 @@ paths:
       operationId: profile_getRiderOverview
       tags:
       - profile
-      summary: Get another rider's period totals and recent activities, as far as their privacy settings
-        allow.
+      summary: Get another rider's profile, career level, period totals, and recent activities, as far
+        as their privacy settings allow.
       parameters:
       - name: id
         in: path
@@ -1069,9 +1076,22 @@ paths:
                     type: string
                   username:
                     type: string
+                  careerData:
+                    $ref: '#/components/schemas/CareerData'
+                  user:
+                    $ref: '#/components/schemas/ProfileUser'
+                  friendsCount:
+                    type: integer
+                  isFriend:
+                    type: boolean
+                  friendRequestPending:
+                    type: boolean
+                  isMuted:
+                    type: boolean
                 additionalProperties: true
       x-codapact-protocol:
         routes:
+        - routes/_main.profile.($id)
         - routes/_main.profile.($id).overview
   /profile/{id}/social:
     get:
@@ -1320,63 +1340,7 @@ paths:
                           $ref: '#/components/schemas/DisplayMetric'
                     additionalProperties: true
                   careerData:
-                    type: object
-                    properties:
-                      historyData:
-                        type: object
-                        properties:
-                          currentPoints:
-                            type: number
-                          experience:
-                            type: integer
-                          history:
-                            type: object
-                            properties:
-                              level-1:
-                                type: string
-                              level-10:
-                                type: string
-                              level-11:
-                                type: string
-                              level-12:
-                                type: string
-                              level-13:
-                                type: string
-                              level-14:
-                                type: string
-                              level-15:
-                                type: string
-                              level-16:
-                                type: string
-                              level-17:
-                                type: string
-                              level-18:
-                                type: string
-                              level-19:
-                                type: string
-                              level-2:
-                                type: string
-                              level-3:
-                                type: string
-                              level-4:
-                                type: string
-                              level-5:
-                                type: string
-                              level-6:
-                                type: string
-                              level-7:
-                                type: string
-                              level-8:
-                                type: string
-                              level-9:
-                                type: string
-                            additionalProperties: true
-                        additionalProperties: true
-                      careerLevels:
-                        type: array
-                        items:
-                          $ref: '#/components/schemas/CareerLevel'
-                    additionalProperties: true
+                    $ref: '#/components/schemas/CareerData'
                   globalChallengePromise: {}
                   activitiesPromise:
                     type: array
@@ -7555,69 +7519,6 @@ components:
       name: session
       description: A website session, from a ROUVY email and password.
   schemas:
-    ActionResult:
-      type: object
-      description: 'What the site answered to a change: where it would go next, or what it returned.'
-      properties:
-        redirect:
-          type: string
-          description: The page the site would open next.
-        status:
-          type: string
-      additionalProperties: true
-    WorkoutSegmentInput:
-      type: object
-      required:
-      - duration
-      - intervalType
-      - primaryType
-      properties:
-        duration:
-          type: integer
-          description: Seconds.
-        intervalType:
-          type: string
-          enum:
-          - CONSTANT
-          - FREE_RIDE
-          - RAMP
-        primaryType:
-          type: string
-          enum:
-          - FTP
-          - POWER
-          - WKG
-        primaryStart:
-          type: number
-          minimum: 0
-          maximum: 500
-        primaryEnd:
-          type: number
-          minimum: 0
-          maximum: 500
-        secondaryMin:
-          type: number
-        secondaryMax:
-          type: number
-        secondaryType:
-          type: string
-          enum:
-          - CADENCE
-    WorkoutInstruction:
-      type: object
-      required:
-      - text
-      - showDuration
-      - durationFromStart
-      properties:
-        text:
-          type: string
-        showDuration:
-          type: integer
-          description: Seconds on screen.
-        durationFromStart:
-          type: integer
-          description: Seconds from the start of the workout.
     AccountProfile:
       type: object
       properties:
@@ -7701,6 +7602,16 @@ components:
           additionalProperties: true
         unlocked:
           type: boolean
+      additionalProperties: true
+    ActionResult:
+      type: object
+      description: 'What the site answered to a change: where it would go next, or what it returned.'
+      properties:
+        redirect:
+          type: string
+          description: The page the site would open next.
+        status:
+          type: string
       additionalProperties: true
     ActivityDetail:
       type: object
@@ -7953,6 +7864,26 @@ components:
           type: number
         totalEta:
           type: number
+      additionalProperties: true
+    CareerData:
+      type: object
+      properties:
+        historyData:
+          type: object
+          properties:
+            currentPoints:
+              type: number
+            experience:
+              type: integer
+            history:
+              type: object
+              description: When each level was reached.
+              additionalProperties: {}
+          additionalProperties: true
+        careerLevels:
+          type: array
+          items:
+            $ref: '#/components/schemas/CareerLevel'
       additionalProperties: true
     CareerLevel:
       type: object
@@ -9065,6 +8996,32 @@ components:
           type: string
           format: date-time
       additionalProperties: true
+    ProfileUser:
+      type: object
+      properties:
+        firebaseUid:
+          type: string
+        username:
+          type: string
+        firstName:
+          type: string
+        lastName:
+          type: string
+        gender:
+          type: string
+        countryCode:
+          type: string
+        careerBadgeUrl:
+          type: string
+        ageGroup:
+          type: string
+        avatar:
+          type:
+          - string
+          - 'null'
+        isPrivate:
+          type: boolean
+      additionalProperties: true
     ProviderCollection:
       type: object
       properties:
@@ -9785,6 +9742,21 @@ components:
         isCustomPlanWorkout:
           type: boolean
       additionalProperties: true
+    WorkoutInstruction:
+      type: object
+      required:
+      - text
+      - showDuration
+      - durationFromStart
+      properties:
+        text:
+          type: string
+        showDuration:
+          type: integer
+          description: Seconds on screen.
+        durationFromStart:
+          type: integer
+          description: Seconds from the start of the workout.
     WorkoutInterval:
       type: object
       properties:
@@ -9841,6 +9813,44 @@ components:
           items:
             type: number
       additionalProperties: true
+    WorkoutSegmentInput:
+      type: object
+      required:
+      - duration
+      - intervalType
+      - primaryType
+      properties:
+        duration:
+          type: integer
+          description: Seconds.
+        intervalType:
+          type: string
+          enum:
+          - CONSTANT
+          - FREE_RIDE
+          - RAMP
+        primaryType:
+          type: string
+          enum:
+          - FTP
+          - POWER
+          - WKG
+        primaryStart:
+          type: number
+          minimum: 0
+          maximum: 500
+        primaryEnd:
+          type: number
+          minimum: 0
+          maximum: 500
+        secondaryMin:
+          type: number
+        secondaryMax:
+          type: number
+        secondaryType:
+          type: string
+          enum:
+          - CADENCE
     WorkoutSummary:
       type: object
       properties:
