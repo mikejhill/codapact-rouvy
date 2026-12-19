@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Callable, Mapping
-from threading import RLock
+from threading import RLock, local
 from typing import Any, Protocol
 from urllib.parse import urlencode, urlsplit
 
@@ -108,6 +108,7 @@ class AccountLogin:
         self._signer = signer
         self._origin = origin.rstrip("/")
         self._lock = RLock()
+        self._used = local()
 
     def __repr__(self) -> str:
         """Never show the email or the password."""
@@ -123,6 +124,7 @@ class AccountLogin:
             )
         with self._lock:
             cookies = self._sessions.load(self._email) or self.login()
+        self._used.cookies = cookies
         jar = "; ".join(f"{name}={value}" for name, value in cookies.items())
         return self._sign(with_headers(request, {"Cookie": jar}))
 
@@ -140,8 +142,14 @@ class AccountLogin:
         return False
 
     def refresh(self, scheme: Any) -> bool:
-        """Sign in again after the site ended the session."""
-        self.login()
+        """Sign in again after the site ended the session.
+
+        Requests that find the same session ended share one new sign-in.
+        """
+        with self._lock:
+            current = self._sessions.load(self._email)
+            if not current or current == getattr(self._used, "cookies", current):
+                self.login()
         return True
 
     def login(self) -> dict[str, str]:

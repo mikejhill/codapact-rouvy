@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from types import SimpleNamespace
 from typing import Any
 
@@ -226,3 +228,21 @@ def test_a_disabled_account_and_a_pause_have_their_own_errors() -> None:
         login(FakeHttp(rejected_login("auth/user-disabled"))).login()
     with pytest.raises(TooManySignInsError):
         login(FakeHttp(rejected_login("auth/too-many-requests"))).login()
+
+
+def test_requests_that_find_the_session_ended_share_one_sign_in() -> None:
+    sessions = MemorySessions()
+    sessions.save(EMAIL, {"__session": "ended"})
+    http = FakeHttp(signed_in("session-2"))
+    account = login(http, sessions=sessions)
+    both_sent = threading.Barrier(2)
+
+    def send(_: int) -> str:
+        account.authenticate(REQUEST, None)
+        both_sent.wait(timeout=5)
+        assert account.refresh(None)
+        return account.authenticate(REQUEST, None).headers["Cookie"]
+
+    with ThreadPoolExecutor(2) as pool:
+        assert list(pool.map(send, range(2))) == ["__session=session-2"] * 2
+    assert len(http.sent) == 1
