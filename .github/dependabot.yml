@@ -8,9 +8,11 @@ updates:
       interval: weekly
     commit-message:
       prefix: "ci"
+    # Major updates get their own PRs, so that one does not hold up the others.
     groups:
       actions:
         patterns: ["*"]
+        update-types: [minor, patch]
 
   # Codapact is left out: a new version needs a regenerated gen/ in the same change.
   - package-ecosystem: uv
@@ -24,5 +26,6 @@ updates:
     groups:
       dependencies:
         patterns: ["*"]
+        update-types: [minor, patch]
     ignore:
       - dependency-name: codapact
